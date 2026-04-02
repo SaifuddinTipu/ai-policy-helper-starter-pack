@@ -11,7 +11,7 @@ A local-first RAG starter with **FastAPI** (backend), **Next.js** (frontend), an
 ```bash
 docker compose up --build
 ```
-- Frontend: http://localhost:3000  
+- Frontend: http://localhost:3010  
 - Backend:  http://localhost:8000/docs  
 - Qdrant:   http://localhost:6333 (UI)
 
@@ -117,7 +117,7 @@ cp .env.example .env
 docker compose up --build
 
 # endpoints
-# frontend: http://localhost:3000
+# frontend: http://localhost:3010
 # backend swagger: http://localhost:8000/docs
 # qdrant ui: http://localhost:6333
 ```
@@ -134,7 +134,7 @@ Frontend:
 cd frontend
 npm install
 npm run dev
-# open http://localhost:3000
+# open http://localhost:3010
 ```
 
 ### Switching LLMs
@@ -159,7 +159,7 @@ npm run dev
 - `GET /api/health` → `{ "status": "ok" }`
 
 ### UI Walkthrough
-1. Open **http://localhost:3000**.
+1. Open **http://localhost:3010**.
 2. In **Admin** card, click **Ingest sample docs** and then **Refresh metrics**.
 3. In **Chat**, ask questions. Click the **source badges** to expand supporting chunks.
 

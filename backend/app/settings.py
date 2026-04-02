@@ -1,5 +1,6 @@
-from pydantic import BaseModel
 import os
+from pydantic import BaseModel
+
 
 class Settings(BaseModel):
     embedding_model: str = os.getenv("EMBEDDING_MODEL", "local-384")
@@ -12,5 +13,7 @@ class Settings(BaseModel):
     chunk_size: int = int(os.getenv("CHUNK_SIZE", "700"))
     chunk_overlap: int = int(os.getenv("CHUNK_OVERLAP", "80"))
     data_dir: str = os.getenv("DATA_DIR", "/app/data")
+    log_level: str = os.getenv("LOG_LEVEL", "INFO")
+
 
 settings = Settings()
